@@ -1,9 +1,9 @@
+const dotenv = require('dotenv');
+dotenv.config({ debug: false });
 const { existsSync, mkdirSync, readFileSync, writeFileSync } = require("fs");
 const { format } = require("date-fns");
 const { ptBR } = require("date-fns/locale");
-const dotenv = require('dotenv');
 
-dotenv.config();
 
 const LAST_ID_FILE = "./lastEmailId.txt";
 
